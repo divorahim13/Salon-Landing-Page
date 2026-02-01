@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Éclat - Ultra Luxury Salon & Spa</title>
+    <meta name="description" content="Experience the pinnacle of luxury beauty services at Éclat. Bespoke hair styling, rejuvenating facials, and holistic therapy in a serene, minimalist sanctuary." />
+    <meta name="keywords" content="luxury salon, hair styling, spa, facial, manicure, minimalist beauty" />
+    <meta property="og:title" content="Éclat - Redefining Elegance" />
+    <meta property="og:description" content="Where timeless beauty meets modern luxury. Book your exclusive appointment today." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?q=80&w=1200" />
+    <meta name="theme-color" content="#F8F8F6" />
+    
+    <!-- Luxury Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#FFFFFF',
+              secondary: '#F8F8F6', /* Warmer off-white */
+              accent: '#C6A87C', /* More muted, champagne gold */
+              charcoal: '#1A1A1A',
+              'charcoal-light': '#4A4A4A',
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Inter"', 'sans-serif'],
+            },
+            animation: {
+              'spin-slow': 'spin 12s linear infinite',
+              'marquee': 'marquee 30s linear infinite',
+              'fade-in-up': 'fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+            },
+            keyframes: {
+              marquee: {
+                '0%': { transform: 'translateX(0%)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(60px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+        cursor: none; /* Hide default cursor for custom one */
+      }
+      
+      @media (max-width: 768px) {
+        html {
+          cursor: auto; /* Restore default cursor on mobile */
+        }
+      }
+
+      /* Custom Scrollbar for Luxury Feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #F8F8F6;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #C6A87C;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #B09265;
+      }
+
+      /* Consistent Selection Style */
+      ::selection {
+        background-color: #C6A87C;
+        color: #ffffff;
+      }
+
+      /* Custom Cursor Styles */
+      .cursor-dot,
+      .cursor-outline {
+        position: fixed;
+        top: 0;
+        left: 0;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        z-index: 9999;
+        pointer-events: none;
+      }
+      .cursor-dot {
+        width: 6px;
+        height: 6px;
+        background-color: #1A1A1A;
+        transition: background-color 0.3s ease;
+      }
+      .cursor-outline {
+        width: 40px;
+        height: 40px;
+        border: 1px solid rgba(26, 26, 26, 0.4);
+        transition: width 0.2s, height 0.2s, background-color 0.2s, border-color 0.3s ease;
+      }
+      
+      body:hover .cursor-outline {
+        opacity: 1;
+      }
+
+      /* Reveal Animation Utility */
+      .reveal-container {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        will-change: opacity, transform;
+      }
+      .reveal-container.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-primary text-charcoal antialiased selection:bg-accent selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
